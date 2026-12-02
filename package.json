@@ -1,0 +1,40 @@
+{
+  "name": "@oblyx-app/mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Oblyx: private access to every model through one Oblyx key. A zero-dependency stdio bridge to https://oblyx.app/mcp.",
+  "type": "module",
+  "bin": {
+    "oblyx-mcp": "bin/oblyx-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "llm",
+    "privacy",
+    "claude",
+    "cursor",
+    "oblyx"
+  ],
+  "homepage": "https://oblyx.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oblyx-ai/oblyx-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/oblyx-ai/oblyx-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "Oblyx <dev@oblyx.app>",
+  "publishConfig": {
+    "access": "public"
+  }
+}
